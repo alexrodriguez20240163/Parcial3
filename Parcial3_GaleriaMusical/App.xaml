@@ -1,0 +1,45 @@
+﻿<?xml version = "1.0" encoding = "UTF-8" ?>
+<Application xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:Parcial3_GaleriaMusical"
+             x:Class="Parcial3_GaleriaMusical.App">
+    <Application.Resources>
+        <ResourceDictionary>
+            <!-- Light Theme -->
+            <Color x:Key="PrimaryLight">#1DB954</Color>
+            <Color x:Key="BackgroundLight">#FFFFFF</Color>
+            <Color x:Key="SurfaceLight">#F5F5F5</Color>
+            <!-- Dark Theme -->
+            <Color x:Key="PrimaryDark">#1DB954</Color>
+            <Color x:Key="BackgroundDark">#121212</Color>
+            <Color x:Key="SurfaceDark">#282828</Color>
+            <!-- Adaptive -->
+
+            <!-- Valores numéricos -->
+            <x:Double x:Key="CornerRadius">10</x:Double>
+            <x:Double x:Key="StandardPadding">15</x:Double>
+            <x:Double x:Key="StandardSpacing">10</x:Double>
+
+            <!-- Estilo para botones primarios -->
+            <Style x:Key="PrimaryButtonStyle" TargetType="Button">
+                <Setter Property="BackgroundColor" Value="{StaticResource Primary}"/>
+                <Setter Property="TextColor" Value="White"/>
+                <Setter Property="FontSize" Value="{StaticResource SubtitleFontSize}"/>
+                <Setter Property="FontAttributes" Value="Bold"/>
+                <Setter Property="CornerRadius" Value="{StaticResource CornerRadius}"/>
+                <Setter Property="HeightRequest" Value="50"/>
+                <Setter Property="Margin" Value="0,5"/>
+            </Style>
+
+            <!-- Estilo para Frame -->
+            <Style x:Key="CardStyle" TargetType="Frame">
+                <Setter Property="BackgroundColor" Value="{StaticResource Surface}"/>
+                <Setter Property="CornerRadius" Value="{StaticResource CornerRadius}"/>
+                <Setter Property="Padding" Value="{StaticResource StandardPadding}"/>
+                <Setter Property="Margin" Value="0,10"/>
+                <Setter Property="HasShadow" Value="True"/>
+            </Style>
+
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
